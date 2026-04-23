@@ -126,6 +126,7 @@ Evaluating your smart contracts across factors including technicals and non-tech
 ### Options to Consider:
 
 - [DeFiSafety](https://defisafety.com)
+- [Sharpe Rug Check](https://www.sharpe.ai/rug-check) - Free multi-chain token safety scanner with 0-100 risk score across Solana, Ethereum, Base, BSC, Arbitrum, and Polygon.
 
 ## Lessons Learned
 
